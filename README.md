@@ -17,6 +17,15 @@ npm install
 npm run dev
 ```
 
+## Publishing to GitHub Pages
+
+This project is pre-configured with `HashRouter`, relative Vite asset paths (`base: './'`), and `.github/workflows/deploy.yml`:
+
+1. Create a new repository on GitHub and push the `main` branch.
+2. In your GitHub repository, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, select **GitHub Actions**.
+4. GitHub will build and publish the live storefront automatically at `https://<your-username>.github.io/<repo-name>/`.
+
 ## Customizing Group Members & Store Details
 
 Edit `src/data/storeData.js` to update `TEAM_MEMBERS`, `OUR_STORY`, `PRODUCTS`, or `STORE_INFO`.
