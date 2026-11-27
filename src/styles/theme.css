@@ -1,0 +1,285 @@
+:root {
+  --solana-espresso: #2b1d15;
+  --solana-espresso-soft: #433025;
+  --solana-terracotta: #b55436;
+  --solana-terracotta-hover: #984329;
+  --solana-caramel: #c88a55;
+  --solana-sage: #4a6050;
+  --solana-cream: #faf6f0;
+  --solana-linen: #f2eae0;
+  --solana-surface: #fffdf9;
+  --solana-muted: #6e5f55;
+  --solana-border: rgba(43, 29, 21, 0.12);
+
+  --bs-primary: #b55436;
+  --bs-primary-rgb: 181, 84, 54;
+  --bs-secondary: #4a6050;
+  --bs-body-bg: #faf6f0;
+  --bs-body-color: #2b1d15;
+  --bs-font-sans-serif: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --bs-border-color: rgba(43, 29, 21, 0.12);
+}
+
+html,
+body {
+  background-color: var(--solana-cream);
+  color: var(--solana-espresso);
+  font-family: var(--bs-font-sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+  letter-spacing: -0.015em;
+}
+
+/* Navbar */
+.solana-navbar {
+  background-color: rgba(250, 246, 240, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--solana-border);
+}
+
+.solana-brand {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--solana-espresso) !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.solana-brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--solana-terracotta);
+  color: #fffdf9;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.solana-nav-link {
+  color: var(--solana-espresso-soft) !important;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.5rem 0.9rem !important;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.solana-nav-link:hover {
+  color: var(--solana-terracotta) !important;
+  background-color: rgba(181, 84, 54, 0.08);
+}
+
+.solana-nav-link.active {
+  color: #fffdf9 !important;
+  background-color: var(--solana-espresso);
+}
+
+/* Buttons */
+.btn-solana-primary {
+  background-color: var(--solana-terracotta);
+  border-color: var(--solana-terracotta);
+  color: #fffdf9;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 0.65rem 1.5rem;
+  transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-solana-primary:hover,
+.btn-solana-primary:focus {
+  background-color: var(--solana-terracotta-hover);
+  border-color: var(--solana-terracotta-hover);
+  color: #fffdf9;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(181, 84, 54, 0.24);
+}
+
+.btn-solana-outline {
+  background-color: transparent;
+  border: 1.5px solid var(--solana-espresso);
+  color: var(--solana-espresso);
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 0.65rem 1.5rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-solana-outline:hover,
+.btn-solana-outline:focus {
+  background-color: var(--solana-espresso);
+  border-color: var(--solana-espresso);
+  color: #fffdf9;
+}
+
+.btn-solana-pill {
+  border-radius: 999px;
+  font-weight: 500;
+  padding: 0.45rem 1.1rem;
+  border: 1px solid var(--solana-border);
+  background-color: var(--solana-surface);
+  color: var(--solana-espresso-soft);
+}
+
+.btn-solana-pill:hover {
+  border-color: var(--solana-terracotta);
+  color: var(--solana-terracotta);
+}
+
+.btn-solana-pill.active-filter {
+  background-color: var(--solana-espresso);
+  border-color: var(--solana-espresso);
+  color: #fffdf9;
+}
+
+/* Hero Section */
+.solana-hero {
+  background: linear-gradient(135deg, #f5ede2 0%, #faf6f0 55%, #efe3d3 100%);
+  border-bottom: 1px solid var(--solana-border);
+}
+
+.solana-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--solana-terracotta);
+  background-color: rgba(181, 84, 54, 0.1);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+}
+
+.solana-hero-media {
+  border-radius: 1.25rem;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(43, 29, 21, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.solana-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Cards & Surfaces */
+.solana-card {
+  background-color: var(--solana-surface);
+  border: 1px solid var(--solana-border);
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.solana-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(43, 29, 21, 0.09);
+}
+
+.solana-card-img-wrap {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--solana-linen);
+}
+
+.solana-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.solana-card:hover .solana-card-img-wrap img {
+  transform: scale(1.04);
+}
+
+.solana-badge {
+  background-color: rgba(74, 96, 80, 0.12) !important;
+  color: var(--solana-sage) !important;
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+}
+
+.solana-price {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  color: var(--solana-espresso);
+}
+
+.solana-surface-panel {
+  background-color: var(--solana-surface);
+  border: 1px solid var(--solana-border);
+  border-radius: 1.15rem;
+}
+
+.solana-linen-band {
+  background-color: var(--solana-linen);
+  border-top: 1px solid var(--solana-border);
+  border-bottom: 1px solid var(--solana-border);
+}
+
+/* Product Detail */
+.solana-product-frame {
+  border-radius: 1.25rem;
+  overflow: hidden;
+  background-color: var(--solana-linen);
+  border: 1px solid var(--solana-border);
+  aspect-ratio: 4 / 3;
+}
+
+.solana-product-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Team Avatar */
+.solana-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--solana-terracotta), var(--solana-caramel));
+  color: #fffdf9;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Footer */
+.solana-footer {
+  background-color: var(--solana-espresso);
+  color: #e9dfd3;
+}
+
+.solana-footer a {
+  color: #e9dfd3;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.solana-footer a:hover {
+  color: var(--solana-caramel);
+}
+
+.text-solana-muted {
+  color: var(--solana-muted);
+}
