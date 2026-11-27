@@ -155,12 +155,12 @@ function HomePage() {
             <span className="solana-eyebrow mb-2">Our Student-Founded Roastery</span>
             <h2 className="h2 font-display mb-3">Born Between Lab Deadlines in Iloilo City</h2>
             <p className="text-solana-muted mx-auto mb-4" style={{ maxWidth: '42rem' }}>
-              Solana Roastery started with four IT classmates who wanted honest, flavorful Filipino
-              coffee for late-night study sessions and slow weekend mornings.
+              Solana Roastery started in Iloilo City with a simple goal: bring honest, flavorful
+              Filipino coffee to late-night study sessions and slow weekend mornings.
             </p>
             <div className="d-flex justify-content-center gap-3 flex-wrap">
               <Button as={Link} to="/about" className="btn-solana-primary">
-                Meet the Owners
+                Meet the Owner
               </Button>
               <Button as={Link} to="/contact" className="btn-solana-outline">
                 Visit or Contact Us

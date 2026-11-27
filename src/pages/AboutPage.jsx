@@ -16,8 +16,8 @@ function AboutPage() {
                 Brewed from Friendship, Curiosity &amp; Pride in Local Harvests
               </h1>
               <p className="lead text-solana-muted mb-0">
-                Meet the student-founders behind our Iloilo City specialty coffee roastery and how a
-                shared study table sparked our storefront.
+                Meet the founder behind our Iloilo City specialty coffee roastery and how a study
+                desk experiment sparked our storefront.
               </p>
             </Col>
           </Row>
@@ -50,45 +50,52 @@ function AboutPage() {
         </Container>
       </section>
 
-      {/* Owners / Group Members */}
+      {/* Owner Section */}
       <section className="py-5 solana-linen-band">
         <Container>
           <div className="text-center mb-5">
-            <span className="solana-eyebrow mb-2">The Group Behind the Beans</span>
-            <h2 className="display-6 fw-bold mb-2">Meet the Owners</h2>
+            <span className="solana-eyebrow mb-2">Behind the Beans</span>
+            <h2 className="display-6 fw-bold mb-2">Meet the Owner</h2>
             <p className="text-solana-muted mb-0">
-              Four IT collaborators bringing small-batch roasting and thoughtful brewing tools online.
+              Bringing small-batch Philippine roasting and thoughtful brewing tools online.
             </p>
           </div>
 
-          <Row xs={1} md={2} className="g-4">
+          <Row className="justify-content-center">
             {TEAM_MEMBERS.map((member) => (
-              <Col key={member.name}>
-                <Card className="solana-card h-100 p-2">
-                  <Card.Body className="p-4">
-                    <div className="d-flex align-items-center gap-3 mb-3">
-                      <div className="solana-avatar" aria-hidden="true">
-                        {member.initials}
+              <Col lg={8} key={member.name}>
+                <Card className="solana-card overflow-hidden">
+                  <Row className="g-0 align-items-center">
+                    <Col sm={5} md={4} className="bg-light">
+                      <div className="solana-owner-photo-wrap">
+                        <img
+                          src={member.image}
+                          alt={member.name}
+                          className="solana-owner-photo"
+                        />
                       </div>
-                      <div>
-                        <Card.Title as="h3" className="h5 font-display mb-1">
-                          {member.name}
-                        </Card.Title>
-                        <Badge bg="" className="solana-badge">
+                    </Col>
+
+                    <Col sm={7} md={8}>
+                      <Card.Body className="p-4 p-md-5">
+                        <Badge bg="" className="solana-badge mb-2">
                           {member.role}
                         </Badge>
-                      </div>
-                    </div>
+                        <Card.Title as="h3" className="h3 font-display mb-3">
+                          {member.name}
+                        </Card.Title>
 
-                    <Card.Text className="text-solana-muted small lh-base mb-3">
-                      {member.bio}
-                    </Card.Text>
+                        <Card.Text className="text-solana-muted lh-base mb-4">
+                          {member.bio}
+                        </Card.Text>
 
-                    <div className="pt-2 border-top small">
-                      <span className="fw-semibold">Go-To Cup:</span>{' '}
-                      <span className="text-solana-muted">{member.favoriteDrink}</span>
-                    </div>
-                  </Card.Body>
+                        <div className="pt-3 border-top small">
+                          <span className="fw-semibold">Go-To Cup:</span>{' '}
+                          <span className="text-solana-muted">{member.favoriteDrink}</span>
+                        </div>
+                      </Card.Body>
+                    </Col>
+                  </Row>
                 </Card>
               </Col>
             ))}

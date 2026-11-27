@@ -5,6 +5,7 @@ import sagadaImg from '../assets/images/sagada-cold-brew.jpg';
 import dripperImg from '../assets/images/kanso-dripper.jpg';
 import kettleImg from '../assets/images/gooseneck-kettle.jpg';
 import mugImg from '../assets/images/stoneware-mug.jpg';
+import ownerEllaImg from '../assets/images/owner-ella.jpg';
 
 export const HERO_MEDIA = heroImage;
 
@@ -150,38 +151,18 @@ export const PRODUCTS = [
 ];
 
 export const OUR_STORY = [
-  'Solana Roastery began around a crowded study table in Iloilo City during our sophomore year in Information Technology. Between coding sprints, lab projects, and early morning classes, our group realized that great coffee was either overpriced or overly bitter — while remarkable beans grown by Filipino farmers across Batangas, Sagada, and Mt. Apo rarely made it into student kitchens.',
-  'What started as a weekend experiment with a borrowed tabletop roaster and a single ceramic dripper quickly grew into a shared passion. Inspired by the warmth of Ilonggo hospitality and the dedication of local highland growers, we launched Solana Roastery to make small-batch Philippine coffee and thoughtful brewing tools approachable, honest, and easy to enjoy at home.',
+  'Solana Roastery began on a quiet study desk in Iloilo City during my Information Technology coursework. Between coding sprints, lab exams, and early morning lectures, I noticed that truly flavorful coffee was either overpriced or overly bitter — while remarkable harvests grown by Filipino farmers across Batangas, Sagada, and Mt. Apo rarely reached student kitchens.',
+  'What started as a weekend experiment with small-batch beans and a single ceramic pour-over dripper soon turned into a personal passion project. Inspired by Ilonggo warmth and the craftsmanship of local highland growers, I founded Solana Roastery to make honest Philippine specialty coffee and thoughtfully curated brewing tools approachable for everyone.',
 ];
 
 export const TEAM_MEMBERS = [
   {
-    name: 'Marco Villanueva',
-    role: 'Co-Founder & Head Roaster',
-    initials: 'MV',
-    bio: 'Handles roast profiling, green bean cupping, and direct partnerships with upland coffee cooperatives.',
+    name: 'Ella Jean P. Venus',
+    role: 'Founder, Owner & Storefront Creator',
+    initials: 'EV',
+    image: ownerEllaImg,
+    bio: 'Information Technology student and coffee enthusiast based in Iloilo City. Handles direct highland bean sourcing, small-batch roast curation, and crafting the Solana Roastery online storefront experience.',
     favoriteDrink: 'Barako Reserve V60 Pour-Over',
-  },
-  {
-    name: 'Andrea Santos',
-    role: 'Co-Founder & Operations Lead',
-    initials: 'AS',
-    bio: 'Oversees weekly batch scheduling, eco-friendly pouch packaging, and nationwide order fulfillment.',
-    favoriteDrink: 'Sagada Iced Cold Brew',
-  },
-  {
-    name: 'Miguel Torrefranca',
-    role: 'Product Curator & UX Lead',
-    initials: 'MT',
-    bio: 'Tests brewing hardware with local potters and designs clean, intuitive digital storefront experiences.',
-    favoriteDrink: 'Mt. Apo Honey Process Black',
-  },
-  {
-    name: 'Claire Bautista',
-    role: 'Customer Care & Community Lead',
-    initials: 'CB',
-    bio: 'Writes beginner-friendly brew guides and assists campus coffee lovers with grind and recipe tips.',
-    favoriteDrink: 'Oat Latte in Speckled Stoneware',
   },
 ];
 
