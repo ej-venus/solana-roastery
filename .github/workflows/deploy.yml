@@ -1,4 +1,4 @@
-name: Deploy Solana Roastery to GitHub Pages
+name: Deploy El Cafe to GitHub Pages
 
 on:
   push:

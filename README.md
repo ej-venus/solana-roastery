@@ -1,4 +1,4 @@
-# Solana Roastery — Online Storefront
+# El Cafe — Online Storefront
 
 An artisanal Philippine specialty coffee & brewing essentials online storefront built with **React + Vite**, **React-Bootstrap**, and **React Router**.
 

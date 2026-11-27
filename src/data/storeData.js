@@ -151,8 +151,8 @@ export const PRODUCTS = [
 ];
 
 export const OUR_STORY = [
-  'Solana Roastery began on a quiet study desk in Iloilo City during my Information Technology coursework. Between coding sprints, lab exams, and early morning lectures, I noticed that truly flavorful coffee was either overpriced or overly bitter — while remarkable harvests grown by Filipino farmers across Batangas, Sagada, and Mt. Apo rarely reached student kitchens.',
-  'What started as a weekend experiment with small-batch beans and a single ceramic pour-over dripper soon turned into a personal passion project. Inspired by Ilonggo warmth and the craftsmanship of local highland growers, I founded Solana Roastery to make honest Philippine specialty coffee and thoughtfully curated brewing tools approachable for everyone.',
+  'El Cafe began on a quiet study desk in Iloilo City during my Information Technology coursework. Between coding sprints, lab exams, and early morning lectures, I noticed that truly flavorful coffee was either overpriced or overly bitter — while remarkable harvests grown by Filipino farmers across Batangas, Sagada, and Mt. Apo rarely reached student kitchens.',
+  'What started as a weekend experiment with small-batch beans and a single ceramic pour-over dripper soon turned into a personal passion project. Inspired by Ilonggo warmth and the craftsmanship of local highland growers, I founded El Cafe to make honest Philippine specialty coffee and thoughtfully curated brewing tools approachable for everyone.',
 ];
 
 export const TEAM_MEMBERS = [
@@ -161,18 +161,18 @@ export const TEAM_MEMBERS = [
     role: 'Founder, Owner & Storefront Creator',
     initials: 'EV',
     image: ownerEllaImg,
-    bio: 'Information Technology student and coffee enthusiast based in Iloilo City. Handles direct highland bean sourcing, small-batch roast curation, and crafting the Solana Roastery online storefront experience.',
+    bio: 'Information Technology student and coffee enthusiast based in Iloilo City. Handles direct highland bean sourcing, small-batch roast curation, and crafting the El Cafe online storefront experience.',
     favoriteDrink: 'Barako Reserve V60 Pour-Over',
   },
 ];
 
 export const STORE_INFO = {
-  brandName: 'Solana Roastery',
+  brandName: 'El Cafe',
   tagline: 'Small-Batch Philippine Coffee & Brewing Essentials',
   address: '128 General Luna Street, City Proper, Iloilo City, 5000 Iloilo, Philippines',
   phone: '+63 (33) 509-4821',
   mobile: '+63 917 842 3109',
-  email: 'hello@solanaroastery.ph',
+  email: 'hello@elcafe.ph',
   hours: 'Monday – Saturday: 8:00 AM – 7:00 PM | Sunday: 10:00 AM – 5:00 PM',
   pickupNote: 'Same-day local pickup available for Iloilo City orders placed before 2:00 PM.',
 };

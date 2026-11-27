@@ -22,7 +22,7 @@ function ShopPage() {
         <div className="mb-4 pb-3 border-bottom d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3">
           <div>
             <span className="solana-eyebrow mb-2">The Pantry &amp; Hardware</span>
-            <h1 className="display-5 fw-bold mb-2">Shop Solana Roastery</h1>
+            <h1 className="display-5 fw-bold mb-2">Shop El Cafe</h1>
             <p className="text-solana-muted mb-0">
               Small-batch single-origin Philippine roasts, cold brew packs, and handcrafted brewing gear.
             </p>

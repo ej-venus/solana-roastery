@@ -62,7 +62,7 @@ function HomePage() {
               <div className="solana-hero-media">
                 <img
                   src={HERO_MEDIA}
-                  alt="Artisanal pour-over coffee brewing with Solana Roastery beans"
+                  alt="Artisanal pour-over coffee brewing with El Cafe beans"
                 />
               </div>
             </Col>
@@ -155,7 +155,7 @@ function HomePage() {
             <span className="solana-eyebrow mb-2">Our Student-Founded Roastery</span>
             <h2 className="h2 font-display mb-3">Born Between Lab Deadlines in Iloilo City</h2>
             <p className="text-solana-muted mx-auto mb-4" style={{ maxWidth: '42rem' }}>
-              Solana Roastery started in Iloilo City with a simple goal: bring honest, flavorful
+              El Cafe started in Iloilo City with a simple goal: bring honest, flavorful
               Filipino coffee to late-night study sessions and slow weekend mornings.
             </p>
             <div className="d-flex justify-content-center gap-3 flex-wrap">

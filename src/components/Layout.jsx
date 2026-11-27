@@ -12,7 +12,7 @@ function Layout() {
         <Container>
           <Navbar.Brand as={Link} to="/" className="solana-brand">
             <span className="solana-brand-mark" aria-hidden="true">
-              S
+              E
             </span>
             <span>{STORE_INFO.brandName}</span>
           </Navbar.Brand>

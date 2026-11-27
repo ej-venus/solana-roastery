@@ -11,7 +11,7 @@ function AboutPage() {
         <Container className="py-2">
           <Row className="justify-content-center">
             <Col lg={9} className="text-center">
-              <span className="solana-eyebrow mb-3">About Solana Roastery</span>
+              <span className="solana-eyebrow mb-3">About El Cafe</span>
               <h1 className="display-5 fw-bold mb-3">
                 Brewed from Friendship, Curiosity &amp; Pride in Local Harvests
               </h1>
